@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="1" tests="13" time="412.671" timestamp="2025-12-26T16:31:43.101836+05:30" hostname="LAPTOP-7M6L23Q8"><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_view_bins_list" time="30.413" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_search_valid_bin" time="29.655" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_empty_search" time="30.582" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_alarm_status_displayed" time="33.076" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_fill_level_color" time="31.286" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_view_location" time="32.272"><failure message="selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;.//button[contains(text(),'View Location')]&quot;}&#10;  (Session info: chrome=143.0.7499.169); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x7ff6a79388e5&#10;&#09;0x7ff6a7938940&#10;&#09;0x7ff6a771165d&#10;&#09;0x7ff6a7769a33&#10;&#09;0x7ff6a7769d3c&#10;&#09;0x7ff6a775c88c&#10;&#09;0x7ff6a775c746&#10;&#09;0x7ff6a77bac97&#10;&#09;0x7ff6a775ac29&#10;&#09;0x7ff6a775ba93&#10;&#09;0x7ff6a7c50640&#10;&#09;0x7ff6a7c4af80&#10;&#09;0x7ff6a7c696e6&#10;&#09;0x7ff6a7955de4&#10;&#09;0x7ff6a795ed8c&#10;&#09;0x7ff6a7942004&#10;&#09;0x7ff6a79421b5&#10;&#09;0x7ff6a7927ee2&#10;&#09;0x7ffae19ae8d7&#10;&#09;0x7ffae264c53c">tests\ui\test_bins_page.py:71: in test_view_location
+    card.find_element(*BinsPage.VIEW_LOCATION).click()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Nadev\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webelement.py:601: in find_element
+    return self._execute(Command.FIND_CHILD_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Nadev\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webelement.py:572: in _execute
+    return self._parent.execute(command, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Nadev\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py:429: in execute
+    self.error_handler.check_response(response)
+C:\Users\Nadev\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":".//button[contains(text(),'View Location')]"}
+E     (Session info: chrome=143.0.7499.169); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	0x7ff6a79388e5
+E   	0x7ff6a7938940
+E   	0x7ff6a771165d
+E   	0x7ff6a7769a33
+E   	0x7ff6a7769d3c
+E   	0x7ff6a775c88c
+E   	0x7ff6a775c746
+E   	0x7ff6a77bac97
+E   	0x7ff6a775ac29
+E   	0x7ff6a775ba93
+E   	0x7ff6a7c50640
+E   	0x7ff6a7c4af80
+E   	0x7ff6a7c696e6
+E   	0x7ff6a7955de4
+E   	0x7ff6a795ed8c
+E   	0x7ff6a7942004
+E   	0x7ff6a79421b5
+E   	0x7ff6a7927ee2
+E   	0x7ffae19ae8d7
+E   	0x7ffae264c53c</failure></testcase><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_admin_can_configure_bins" time="30.479"><failure message="assert False&#10; +  where False = is_bin_configuration_visible()&#10; +    where is_bin_configuration_visible = &lt;pages.bins_page.BinsPage object at 0x0000021E2FD085A0&gt;.is_bin_configuration_visible">tests\ui\test_bins_page.py:80: in test_admin_can_configure_bins
+    assert bins.is_bin_configuration_visible()
+E   assert False
+E    +  where False = is_bin_configuration_visible()
+E    +    where is_bin_configuration_visible = &lt;pages.bins_page.BinsPage object at 0x0000021E2FD085A0&gt;.is_bin_configuration_visible</failure></testcase><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_executive_cannot_configure_bins" time="5.879"><skipped type="pytest.skip" message="Role-based login implementation needed">C:\Project\IoT_autotest\tests\ui\test_bins_page.py:86: Role-based login implementation needed</skipped></testcase><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_filter_by_domain" time="49.482" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_filter_by_zone" time="34.307" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_bin_details_displayed" time="27.238"><failure message="assert 'Bin_' in 'Team Management\nManage your team efficiently\nManage Users'&#10; +  where 'Team Management\nManage your team efficiently\nManage Users' = &lt;selenium.webdriver.remote.webelement.WebElement (session=&quot;c9e390ff54ff7ff5a710b38d415291e3&quot;, element=&quot;f.E805B5CF8098B07BCB6895399961F5E9.d.9BEECF77400C1595D2ACE4EE6F82D342.e.12&quot;)&gt;.text">tests\ui\test_bins_page.py:122: in test_bin_details_displayed
+    assert "Bin_" in first_card.text
+E   assert 'Bin_' in 'Team Management\nManage your team efficiently\nManage Users'
+E    +  where 'Team Management\nManage your team efficiently\nManage Users' = &lt;selenium.webdriver.remote.webelement.WebElement (session="c9e390ff54ff7ff5a710b38d415291e3", element="f.E805B5CF8098B07BCB6895399961F5E9.d.9BEECF77400C1595D2ACE4EE6F82D342.e.12")&gt;.text</failure></testcase><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_temperature_displayed" time="28.287" /><testcase classname="tests.ui.test_bins_page.TestBinsPage" name="test_battery_level_displayed" time="27.161" /></testsuite></testsuites>

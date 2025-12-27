@@ -1,0 +1,13 @@
+# Core testing framework
+pytest>=7.0.0
+pytest-html>=3.0.0
+
+# Web automation
+selenium>=4.0.0
+webdriver-manager>=4.0.0
+
+# API testing
+requests>=2.25.0
+
+# Utilities
+python-dotenv>=1.0.0

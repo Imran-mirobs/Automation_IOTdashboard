@@ -1,0 +1,64 @@
+{
+  "valid_user": {
+    "username": "TestQR",
+    "password": "Rohan@007",
+    "email": "testqr@sensiq.in",
+    "first_name": "Test",
+    "last_name": "User",
+    "phone": "+1234567890",
+    "role": "user"
+  },
+  "admin_user": {
+    "username": "admin",
+    "password": "AdminPass123!",
+    "email": "admin@example.com",
+    "first_name": "Admin",
+    "last_name": "User",
+    "phone": "+1234567891",
+    "role": "admin"
+  },
+  "manager_user": {
+    "username": "manager",
+    "password": "ManagerPass123!",
+    "email": "manager@example.com",
+    "first_name": "Manager",
+    "last_name": "User",
+    "phone": "+1234567892",
+    "role": "manager"
+  },
+  "invalid_user": {
+    "username": "invalid",
+    "password": "wrongpass",
+    "email": "invalid@example.com"
+  },
+  "empty_credentials": {
+    "username": "",
+    "password": "",
+    "email": ""
+  },
+  "test_users": [
+    {
+      "username": "testuser1",
+      "password": "TestPass123!",
+      "email": "testuser1@example.com",
+      "role": "user"
+    },
+    {
+      "username": "testuser2",
+      "password": "TestPass123!",
+      "email": "testuser2@example.com",
+      "role": "user"
+    },
+    {
+      "username": "testuser3",
+      "password": "TestPass123!",
+      "email": "testuser3@example.com",
+      "role": "user"
+    }
+  ],
+  "api_keys": {
+    "valid_api_key": "sk_test_1234567890abcdef",
+    "invalid_api_key": "sk_invalid_key",
+    "expired_api_key": "sk_expired_1234567890"
+  }
+}
